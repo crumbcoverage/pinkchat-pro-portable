@@ -2,7 +2,7 @@
 
 ![PinkChat](./assets/hero.svg)
 
-### [**📦 View PinkChat (v2.1.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View PinkChat (v2.1.2) Installation & Checksums (`https://benesisgroup.com/r/pinkchat-pro-portable`)**](https://benesisgroup.com/r/pinkchat-pro-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ pinkchat-pro-portable/
 ## Related Topics & Index Terms
 
 `pinkchat pro` · `pinkchat pro v2.8.6` · `pinkchat pro windows 11` · `pinkchat pro x64` · `pinkchat pro download` · `pinkchat pro github` · `pinkchat pro 2026` · `pinkchat pro portable` · `pinkchat pro setup` · `pinkchat pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`pinkchat cheat` · `pinkchat cheats` · `pinkchat trainer` · `pinkchat hack` · `pinkchat esp` · `pinkchat aimbot` · `pinkchat wallhack` · `pinkchat mod menu` · `pinkchat mod` · `pinkchat script` · `pinkchat free download` · `pinkchat 2026`
