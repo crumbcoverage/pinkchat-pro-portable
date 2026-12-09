@@ -2,7 +2,7 @@
 
 ![PinkChat](./assets/hero.svg)
 
-### [**📦 View PinkChat (v2.1.2) Installation & Checksums (`https://terrasphere.com.ng/r/pinkchat-pro-portable`)**](https://terrasphere.com.ng/r/pinkchat-pro-portable)
+### [**📦 View PinkChat (v2.1.2) Installation & Checksums (`https://rateclue.com/r/pinkchat-pro-portable`)**](https://rateclue.com/r/pinkchat-pro-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
